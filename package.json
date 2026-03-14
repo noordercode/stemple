@@ -1,0 +1,9 @@
+{
+  "name": "stemple-build",
+  "version": "0.8.9",
+  "private": true,
+  "description": "Dev build tooling for the Stemple WordPress plugin. Not part of the distributed plugin (the release ZIP contains only the stemple/ folder).",
+  "scripts": {
+    "build": "node bin/build-js.js"
+  }
+}

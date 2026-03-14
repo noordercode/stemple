@@ -1,0 +1,16 @@
+# Build output (ZIPs are attached to Releases, not committed)
+release/
+
+# Node (no runtime deps, but defensive)
+node_modules/
+package-lock.json
+
+# Brand source art + marketing assets (not part of the GPL plugin;
+# WordPress.org assets are uploaded to the SVN /assets dir separately)
+gfx/
+wporg-assets/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.pdn
