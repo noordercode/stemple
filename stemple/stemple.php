@@ -3,7 +3,7 @@
  * Plugin Name: Stemple
  * Plugin URI: https://github.com/noordercode/stemple
  * Description: Client-review player: single video with up to 6 audio stems (on/off toggles) in tight sync. Optional persistence and lightweight logging.
- * Version: 0.8.0
+ * Version: 0.8.4
  * Requires at least: 6.4
  * Requires PHP: 8.1
  * Author: Stan van den Baar
