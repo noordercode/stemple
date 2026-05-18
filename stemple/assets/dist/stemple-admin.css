@@ -1,0 +1,70 @@
+/**
+ * Stemple – Admin styles
+ */
+
+/* Editor layout */
+.st-editor .form-table th { width: 140px; }
+.st-editor .form-table td { vertical-align: middle; }
+.st-editor .st-browse-media { margin-left: 4px; vertical-align: baseline; }
+
+/* Stem rows */
+.st-stem-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.st-stem-row label {
+  min-width: 52px;
+  font-weight: 600;
+}
+.st-stem-row input[type="url"] { flex: 1; min-width: 0; }
+.st-stem-row .small-text { width: 80px; }
+.st-remove-stem {
+  color: #b32d2e !important;
+  border-color: #b32d2e !important;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Shortcode display */
+.st-shortcode-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 12px 0;
+}
+.st-shortcode-wrap input {
+  font-family: Consolas, monospace;
+  background: #f0f0f1;
+  width: 320px;
+}
+
+/* User checklist (Access Groups editor) */
+.st-user-checklist {
+  max-height: 280px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 2px 0;
+  max-width: 420px;
+}
+.st-user-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px;
+  cursor: pointer;
+  border-radius: 3px;
+  line-height: 1.3;
+}
+.st-user-row:hover { background: #f0f6fc; }
+.st-user-row input[type="checkbox"] { margin: 0; flex-shrink: 0; }
+.st-user-name { font-weight: 600; font-size: 13px; }
+.st-user-email { color: #777; font-size: 12px; margin-left: auto; }
+
+/* Player list */
+.st-player-list .column-shortcode { width: 240px; font-family: Consolas, monospace; font-size: 12px; }
+.st-player-list .column-stems { width: 80px; text-align: center; }
+.st-player-list .column-date { width: 160px; }
+.st-player-list .row-actions .delete a { color: #b32d2e; }

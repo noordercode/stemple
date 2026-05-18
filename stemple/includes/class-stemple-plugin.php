@@ -2,7 +2,7 @@
 if (!defined('ABSPATH')) { exit; }
 
 class Stemple_Plugin {
-    const VER = '0.8.7';
+    const VER = '0.8.9';
     const OPT = 'stemple_options';
     const TABLE = 'stemple_logs';
 
